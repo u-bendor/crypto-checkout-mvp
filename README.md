@@ -1,5 +1,7 @@
 # crypto-checkout-mvp
 
+[![CI](https://github.com/u-bendor/crypto-checkout-mvp/actions/workflows/ci.yml/badge.svg)](https://github.com/u-bendor/crypto-checkout-mvp/actions/workflows/ci.yml)
+
 Self-hosted, non-custodial Web3 authentication and ERC-20 (USDC) payment settlement gateway built with FastAPI and modern `uv` packaging.
 
 ## Architecture
